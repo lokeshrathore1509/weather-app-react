@@ -1,0 +1,24 @@
+/* .InfoBox {
+
+    text-align:center ;
+     margin-top:20px;
+}
+
+.cardContainer {
+
+    display: flex;
+    justify-content: center;
+   
+    
+} */
+
+
+.InfoBox{
+    width:100%;
+}
+
+.cardContainer{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
